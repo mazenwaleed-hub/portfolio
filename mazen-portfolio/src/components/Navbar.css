@@ -1,0 +1,138 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  padding: 5px 140px;
+  font-size: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 1000;
+}
+/* nav controls */
+nav h3 {
+  font-size: 1em;
+}
+nav h3 a {
+  color: var(--text);
+}
+nav .nav-controls {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+nav .nav-controls .nav-btns {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 10px;
+}
+nav .nav-controls .nav-btns button {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 14px;
+  line-height: 1;
+  border-radius: 10px;
+  border: 1px solid #2e3543;
+  background-color: #2e3543;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+nav .nav-controls .nav-btns button:hover {
+  border: 1px solid var(--accent);
+}
+
+nav .nav-controls .nav-btns button svg {
+  width: 18px;
+  height: 18px;
+}
+nav .nav-controls ul {
+  font-size: 0.7em;
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+nav .nav-controls ul a {
+  color: var(--text);
+  font-weight: 500;
+  transition: 0.3s;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+nav .nav-controls .nav-btns .bars {
+  display: none;
+}
+nav .nav-controls ul a:hover {
+  background-color: var(--bg-hover);
+}
+/* Tablet */
+@media (max-width: 1000px) {
+  nav {
+    padding: 5px 6%;
+  }
+
+  nav .nav-controls {
+    gap: 15px;
+  }
+
+  nav .nav-controls ul a {
+    padding: 10px 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  nav {
+    padding: 5px 5%;
+    height: 65px;
+  }
+
+  nav .nav-controls .nav-btns .bars {
+    display: flex;
+  }
+
+  nav .nav-controls {
+    gap: 10px;
+  }
+
+  nav .nav-controls ul {
+    position: absolute;
+    top: 70px;
+    right: 5%;
+    width: 90%;
+    padding: 15px;
+    box-sizing: border-box;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+
+  nav .nav-controls ul.active {
+    display: flex;
+  }
+
+  nav .nav-controls ul a {
+    display: block;
+    padding: 12px 15px;
+  }
+
+  nav h3 {
+    font-size: 17px;
+  }
+}
