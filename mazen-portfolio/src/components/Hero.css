@@ -1,14 +1,14 @@
 .hero-section {
   position: relative;
   isolation: isolate;
-  min-height: 70vh;
+  box-sizing: border-box;
+  min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 70px;
-  padding: 140px;
+  padding: 100px 140px;
   overflow: hidden;
-
 }
 /* Hero Content */
 
@@ -192,7 +192,6 @@
     opacity: 0.45;
   }
 }
-
 
 /* Large Tablets & Small Laptops */
 @media (max-width: 1200px) {
