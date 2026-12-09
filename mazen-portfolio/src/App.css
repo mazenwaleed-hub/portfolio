@@ -20,6 +20,7 @@
 body {
   color: white;
   background-color: var(--bg);
+  scroll-behavior: smooth;
 }
 * {
   margin: 0;

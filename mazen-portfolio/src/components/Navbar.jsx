@@ -29,7 +29,7 @@ export function Navbar({ lang, toggleLanguage, theme, toggleTheme }) {
             <a href="#">Contact</a>
           </li>
           <li>
-            <a href="#">Work</a>
+            <a href="#work">Work</a>
           </li>
         </ul>
       </div>

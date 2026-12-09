@@ -2,6 +2,7 @@ import { useState } from "react";
 import "./App.css";
 import { Navbar } from "./components/Navbar";
 import { Hero } from "./components/Hero";
+import { Work } from "./components/Work";
 
 function App() {
   const [theme, setTheme] = useState("dark")
@@ -18,6 +19,7 @@ function App() {
       <Navbar lang={lang} toggleLanguage={toggleLanguage} theme={theme} toggleTheme={toggleTheme} />
       <div className="homeContainer">
         <Hero lang={lang}/>
+        <Work lang={lang}/>
       </div>
     </main>
   );
