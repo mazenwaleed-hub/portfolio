@@ -11,6 +11,11 @@ nav {
   width: 100%;
   box-sizing: border-box;
   z-index: 1000;
+  background: rgba(12, 15, 22, 0.65);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 /* nav controls */
 nav h3 {

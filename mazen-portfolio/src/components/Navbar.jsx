@@ -20,13 +20,13 @@ export function Navbar({ lang, toggleLanguage, theme, toggleTheme }) {
         </div>
         <ul className={isOpen ? "nav-links active" : "nav-links"}>
           <li>
-            <a href="#">Services</a>
+            <a href="#">Contact</a>
           </li>
           <li>
             <a href="#">About</a>
           </li>
           <li>
-            <a href="#">Contact</a>
+            <a href="#services">Services</a>
           </li>
           <li>
             <a href="#work">Work</a>

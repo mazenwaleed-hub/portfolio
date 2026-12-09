@@ -3,6 +3,7 @@ import "./App.css";
 import { Navbar } from "./components/Navbar";
 import { Hero } from "./components/Hero";
 import { Work } from "./components/Work";
+import { Services } from "./components/Services";
 
 function App() {
   const [theme, setTheme] = useState("dark")
@@ -20,6 +21,7 @@ function App() {
       <div className="homeContainer">
         <Hero lang={lang}/>
         <Work lang={lang}/>
+        <Services  lang={lang}/>
       </div>
     </main>
   );
