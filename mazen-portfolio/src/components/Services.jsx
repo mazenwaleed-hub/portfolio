@@ -91,7 +91,7 @@ export function Services({ lang }) {
   const content = servicesContent[lang];
 
   return (
-    <section className="services-section" dir={lang === "ar" ? "rtl" : "ltr"}>
+    <section id="services" className="services-section" dir={lang === "ar" ? "rtl" : "ltr"}>
       <div className="services-header">
         <span className="services-label">{content.label}</span>
 

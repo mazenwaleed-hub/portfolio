@@ -4,6 +4,7 @@ import { Navbar } from "./components/Navbar";
 import { Hero } from "./components/Hero";
 import { Work } from "./components/Work";
 import { Services } from "./components/Services";
+import { About } from "./components/About";
 
 function App() {
   const [theme, setTheme] = useState("dark")
@@ -22,6 +23,7 @@ function App() {
         <Hero lang={lang}/>
         <Work lang={lang}/>
         <Services  lang={lang}/>
+        <About  lang={lang}/>
       </div>
     </main>
   );
